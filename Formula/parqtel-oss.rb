@@ -10,7 +10,7 @@ class ParqtelOss < Formula
   # version number. The matching version in the URL also triggers
   # a Homebrew audit false-positive (silenced in CI via
   # `--except=version`; see docs/ARCHITECTURE.md).
-  version "0.1.0"
+  version "0.6.0"
   license "Apache-2.0"
 
   # `brew livecheck` watches the upstream parqtel-oss GitHub releases
@@ -37,21 +37,21 @@ class ParqtelOss < Formula
   on_macos do
     on_arm do
       url "https://github.com/parqtel/homebrew-tap/releases/download/v#{version}/parqtel-oss-v#{version}-darwin-arm64.tar.gz"
-      sha256 "50017248ebf7c2734b67b139e70ee17e475ac53dc3b66d62e2861c6fcd88e41d" # parqtel-oss-v#{version}-darwin-arm64.tar.gz
+      sha256 "3a0ef6a959865480001c3a0203679a2dd16006f461e3d2123b630caa0081a0ff" # parqtel-oss-v#{version}-darwin-arm64.tar.gz
     end
     on_intel do
       url "https://github.com/parqtel/homebrew-tap/releases/download/v#{version}/parqtel-oss-v#{version}-darwin-amd64.tar.gz"
-      sha256 "7c1e9232338b4dcb167e7c7dd911bf53c6eb16b4551fc246d3e6ff9d95d7e9b0" # parqtel-oss-v#{version}-darwin-amd64.tar.gz
+      sha256 "0326e69ea967f0ec5f8bb2712a20e51476b002194758e0ac3f5ecc6d36572a34" # parqtel-oss-v#{version}-darwin-amd64.tar.gz
     end
   end
   on_linux do
     on_arm do
       url "https://github.com/parqtel/homebrew-tap/releases/download/v#{version}/parqtel-oss-v#{version}-linux-arm64.tar.gz"
-      sha256 "1cd950bdd39cf5e9fbc9a7defa677bc6f8a1250bb458c87e382d2ce3b5c9d449" # parqtel-oss-v#{version}-linux-arm64.tar.gz
+      sha256 "64f08c2df371b9f0c3305724bc3c58edac929c9159cd135c2ac645a9e01c8b8f" # parqtel-oss-v#{version}-linux-arm64.tar.gz
     end
     on_intel do
       url "https://github.com/parqtel/homebrew-tap/releases/download/v#{version}/parqtel-oss-v#{version}-linux-amd64.tar.gz"
-      sha256 "56bdf82c5478ad58e01761f307551b9559d22e4492746c953d29806d77c1e074" # parqtel-oss-v#{version}-linux-amd64.tar.gz
+      sha256 "b193740091612cf26fb705c8b09802dc99a3951700c9c4ccdc635d48a542f91b" # parqtel-oss-v#{version}-linux-amd64.tar.gz
     end
   end
 
